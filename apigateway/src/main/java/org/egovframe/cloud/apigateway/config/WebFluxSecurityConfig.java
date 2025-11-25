@@ -33,7 +33,8 @@ public class WebFluxSecurityConfig {
 
     private final static String[] PERMITALL_ANTPATTERNS = {
             ReactiveAuthorization.AUTHORIZATION_URI, "/", "/csrf",
-            "/member-service/login",
+            "/member-service/api/v1/login",
+            "/member-service/api/v1/refresh/token",
             "/shop-service/payments/**",
             "/shop-service/api/vq/**",
             "/shop-service/toss-payment.html",
